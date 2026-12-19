@@ -1,0 +1,36 @@
+{
+  "catalogue_rows": 20367,
+  "labelled_rows": 15737,
+  "split": {
+    "train": {
+      "signals": 12624,
+      "stars": 7891
+    },
+    "validation": {
+      "signals": 1569,
+      "stars": 987
+    },
+    "test": {
+      "signals": 1544,
+      "stars": 987
+    }
+  },
+  "validation": {
+    "roc_auc": 0.9493923675954284,
+    "average_precision": 0.7883635716541093,
+    "accuracy": 0.8986615678776291,
+    "precision": 0.7643835616438356,
+    "recall": 0.7926136363636364,
+    "f1": 0.7782426778242678,
+    "confusion_matrix": [
+      [
+        1131,
+        86
+      ],
+      [
+        73,
+        279
+      ]
+    ]
+  }
+}

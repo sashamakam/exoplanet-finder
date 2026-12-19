@@ -1,0 +1,9 @@
+.venv/
+.env*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+models/
+.DS_Store
+.mplconfig/
+*.log
